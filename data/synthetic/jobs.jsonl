@@ -1,0 +1,60 @@
+{"job_id": 1, "title": "Data Analyst", "required_skills": ["NodeJS", "docker", "Python", "React", "JS"], "min_years": 1, "location": "Faisalabad"}
+{"job_id": 2, "title": "Data Analyst", "required_skills": ["node.js", "ReactJS"], "min_years": 3, "location": "Remote"}
+{"job_id": 3, "title": "Python Developer", "required_skills": ["React", "ML", "SQL", "Node.js", "python "], "min_years": 5, "location": "Rawalpindi"}
+{"job_id": 4, "title": "Full Stack Developer", "required_skills": ["Machine Learning", "react", "node.js", "PYTHON"], "min_years": 3, "location": "Karachi"}
+{"job_id": 5, "title": "Python Developer", "required_skills": ["PYTHON", "Sql", "MS Excel", "react"], "min_years": 1, "location": "Lahore"}
+{"job_id": 6, "title": "Python Developer", "required_skills": ["React", "JS", "Excel"], "min_years": 2, "location": "Faisalabad"}
+{"job_id": 7, "title": "ML Engineer", "required_skills": ["Machine Learning", "python ", "JS", "excel", "SQL"], "min_years": 3, "location": "Lahore"}
+{"job_id": 8, "title": "Frontend Developer", "required_skills": ["Excel", "ReactJS", "node.js", "Docker", "Python"], "min_years": 5, "location": "Islamabad"}
+{"job_id": 9, "title": "Backend Developer", "required_skills": ["Sql", "machine learning", "python ", "MS Excel", "Docker"], "min_years": 3, "location": "Islamabad"}
+{"job_id": 10, "title": "Python Developer", "required_skills": ["Python", "ML", "Docker", "JavaScript", "Node.js"], "min_years": 1, "location": "Karachi"}
+{"job_id": 11, "title": "Python Developer", "required_skills": ["node.js", "JS", "sql", "MS Excel", "Machine Learning"], "min_years": 0, "location": "Faisalabad"}
+{"job_id": 12, "title": "Backend Developer", "required_skills": ["JavaScript", "DOCKER", "ReactJS", "machine learning", "Sql"], "min_years": 3, "location": "Lahore"}
+{"job_id": 13, "title": "ML Engineer", "required_skills": ["ReactJS", "Machine Learning", "Docker"], "min_years": 4, "location": "Lahore"}
+{"job_id": 14, "title": "Frontend Developer", "required_skills": ["DOCKER", "ReactJS", "sql", "JavaScript"], "min_years": 1, "location": "Islamabad"}
+{"job_id": 15, "title": "ML Engineer", "required_skills": ["docker", "PYTHON", "SQL"], "min_years": 0, "location": "Remote"}
+{"job_id": 16, "title": "ML Engineer", "required_skills": ["JS", "python ", "react", "MS Excel"], "min_years": 5, "location": "Lahore"}
+{"job_id": 17, "title": "Data Analyst", "required_skills": ["ML", "JS", "Sql"], "min_years": 3, "location": "Rawalpindi"}
+{"job_id": 18, "title": "Full Stack Developer", "required_skills": ["SQL", "excel"], "min_years": 5, "location": "Faisalabad"}
+{"job_id": 19, "title": "Backend Developer", "required_skills": ["python ", "machine learning", "node.js", "excel"], "min_years": 1, "location": "Rawalpindi"}
+{"job_id": 20, "title": "Backend Developer", "required_skills": ["React", "Node.js"], "min_years": 1, "location": "Lahore"}
+{"job_id": 21, "title": "ML Engineer", "required_skills": ["JavaScript", "excel"], "min_years": 2, "location": "Faisalabad"}
+{"job_id": 22, "title": "Backend Developer", "required_skills": ["NodeJS", "javascript", "python ", "Excel", "react"], "min_years": 4, "location": "Rawalpindi"}
+{"job_id": 23, "title": "Frontend Developer", "required_skills": ["react", "Docker", "excel", "Python"], "min_years": 1, "location": "Rawalpindi"}
+{"job_id": 24, "title": "Data Analyst", "required_skills": ["sql", "javascript", "NodeJS"], "min_years": 4, "location": "Lahore"}
+{"job_id": 25, "title": "Full Stack Developer", "required_skills": ["MS Excel", "Node.js"], "min_years": 4, "location": "Lahore"}
+{"job_id": 26, "title": "Data Analyst", "required_skills": ["ML", "JS", "docker", "react"], "min_years": 2, "location": "Karachi"}
+{"job_id": 27, "title": "ML Engineer", "required_skills": ["DOCKER", "machine learning", "python ", "javascript"], "min_years": 5, "location": "Rawalpindi"}
+{"job_id": 28, "title": "Backend Developer", "required_skills": ["Machine Learning", "JS", "python ", "Sql"], "min_years": 2, "location": "Islamabad"}
+{"job_id": 29, "title": "Frontend Developer", "required_skills": ["SQL", "node.js", "ML", "DOCKER"], "min_years": 2, "location": "Remote"}
+{"job_id": 30, "title": "Data Analyst", "required_skills": ["excel", "react"], "min_years": 3, "location": "Faisalabad"}
+{"job_id": 31, "title": "Full Stack Developer", "required_skills": ["Sql", "ReactJS"], "min_years": 1, "location": "Remote"}
+{"job_id": 32, "title": "Backend Developer", "required_skills": ["JS", "Machine Learning", "react", "Node.js", "DOCKER"], "min_years": 2, "location": "Remote"}
+{"job_id": 33, "title": "Backend Developer", "required_skills": ["JavaScript", "excel", "Python"], "min_years": 5, "location": "Islamabad"}
+{"job_id": 34, "title": "ML Engineer", "required_skills": ["JS", "React", "ML", "Docker"], "min_years": 5, "location": "Rawalpindi"}
+{"job_id": 35, "title": "Backend Developer", "required_skills": ["MS Excel", "Node.js"], "min_years": 5, "location": "Faisalabad"}
+{"job_id": 36, "title": "Backend Developer", "required_skills": ["Docker", "python ", "NodeJS", "javascript"], "min_years": 3, "location": "Karachi"}
+{"job_id": 37, "title": "Frontend Developer", "required_skills": ["node.js", "SQL", "react"], "min_years": 5, "location": "Lahore"}
+{"job_id": 38, "title": "Python Developer", "required_skills": ["ML", "Node.js", "Docker", "MS Excel", "JS"], "min_years": 5, "location": "Faisalabad"}
+{"job_id": 39, "title": "ML Engineer", "required_skills": ["MS Excel", "sql", "Python", "JS", "node.js"], "min_years": 1, "location": "Lahore"}
+{"job_id": 40, "title": "Full Stack Developer", "required_skills": ["Sql", "NodeJS"], "min_years": 2, "location": "Karachi"}
+{"job_id": 41, "title": "Python Developer", "required_skills": ["ML", "NodeJS", "PYTHON", "javascript", "ReactJS"], "min_years": 4, "location": "Islamabad"}
+{"job_id": 42, "title": "ML Engineer", "required_skills": ["JavaScript", "SQL", "react"], "min_years": 0, "location": "Karachi"}
+{"job_id": 43, "title": "Data Analyst", "required_skills": ["Sql", "javascript", "Python"], "min_years": 0, "location": "Islamabad"}
+{"job_id": 44, "title": "Full Stack Developer", "required_skills": ["docker", "javascript"], "min_years": 4, "location": "Lahore"}
+{"job_id": 45, "title": "Backend Developer", "required_skills": ["Node.js", "JavaScript"], "min_years": 5, "location": "Lahore"}
+{"job_id": 46, "title": "ML Engineer", "required_skills": ["DOCKER", "Python", "Machine Learning", "ReactJS", "Sql"], "min_years": 5, "location": "Lahore"}
+{"job_id": 47, "title": "Frontend Developer", "required_skills": ["NodeJS", "JavaScript", "machine learning", "ReactJS", "MS Excel"], "min_years": 0, "location": "Islamabad"}
+{"job_id": 48, "title": "Python Developer", "required_skills": ["MS Excel", "Node.js"], "min_years": 2, "location": "Rawalpindi"}
+{"job_id": 49, "title": "Data Analyst", "required_skills": ["DOCKER", "react", "Node.js", "PYTHON"], "min_years": 3, "location": "Islamabad"}
+{"job_id": 50, "title": "Data Analyst", "required_skills": ["Python", "JavaScript"], "min_years": 4, "location": "Remote"}
+{"job_id": 51, "title": "ML Engineer", "required_skills": ["Node.js", "DOCKER", "machine learning"], "min_years": 0, "location": "Islamabad"}
+{"job_id": 52, "title": "Full Stack Developer", "required_skills": ["excel", "React", "Docker"], "min_years": 1, "location": "Lahore"}
+{"job_id": 53, "title": "Frontend Developer", "required_skills": ["JavaScript", "SQL", "Excel", "Python"], "min_years": 5, "location": "Remote"}
+{"job_id": 54, "title": "Data Analyst", "required_skills": ["javascript", "SQL", "ML", "react"], "min_years": 1, "location": "Lahore"}
+{"job_id": 55, "title": "ML Engineer", "required_skills": ["MS Excel", "React", "SQL", "JavaScript", "machine learning"], "min_years": 5, "location": "Lahore"}
+{"job_id": 56, "title": "Data Analyst", "required_skills": ["docker", "machine learning"], "min_years": 5, "location": "Faisalabad"}
+{"job_id": 57, "title": "Data Analyst", "required_skills": ["JS", "Machine Learning", "python ", "NodeJS", "SQL"], "min_years": 0, "location": "Islamabad"}
+{"job_id": 58, "title": "Full Stack Developer", "required_skills": ["PYTHON", "javascript", "DOCKER", "machine learning"], "min_years": 1, "location": "Remote"}
+{"job_id": 59, "title": "Frontend Developer", "required_skills": ["DOCKER", "JavaScript"], "min_years": 3, "location": "Islamabad"}
+{"job_id": 60, "title": "Full Stack Developer", "required_skills": ["React", "DOCKER", "Machine Learning", "javascript", "python "], "min_years": 3, "location": "Karachi"}
